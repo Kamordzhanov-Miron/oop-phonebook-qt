@@ -1,0 +1,45 @@
+# === Qt Creator и сборка ===
+build-*
+*.user
+*.user.*
+*.qmlproject
+.qmake.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+
+# === Скомпилированные файлы (C++ / MinGW) ===
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.so
+*.dylib
+
+# === Временные файлы ОС и редакторов ===
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.suo
+*.sdf
+*.opensdf
+*.sln.docstates
+ipch/
+
+# === Файлы данных программы (чтобы не пушить тестовые контакты) ===
+contacts.txt
+config.ini
